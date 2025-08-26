@@ -1,6 +1,0 @@
-/usr/local/lib/libsvm.a
-/usr/local/include/svm.h
-/usr/local/lib/cmake/LibSVM/LibSVMTargets.cmake
-/usr/local/lib/cmake/LibSVM/LibSVMTargets-noconfig.cmake
-/usr/local/lib/cmake/LibSVM/LibSVMConfig.cmake
-/usr/local/lib/cmake/LibSVM/LibSVMConfigVersion.cmake
